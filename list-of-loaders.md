@@ -144,7 +144,7 @@
 * [`react-markdown`](https://github.com/javiercf/react-markdown-loader): Compiles Markdown to a React Component using the markdown-parse parser
 * [`front-matter`](https://github.com/elliottsj/front-matter-loader): Extracts YAML frontmatter
 * [`markdown`](https://github.com/peerigon/markdown-loader): Compiles Markdown to HTML
-* [`rails-erb`](https://github.com/usabilityhub/rails-erb-loader): Compiles ERB files using Ruby on Rails
+* [`rails-erb`](https://github.com/usabilityhub/rails-erb-loader): Compiles ERB files using Ruby
 * [`slim-lang`](https://github.com/maxpleaner/slim-lang-loader): Loads Slim templates into JS as HTML strings
 * [`remarkable`](https://github.com/unindented/remarkable-loader): Compiles Markdown to HTML using the Remarkable parser
 * [`markdown-it`](https://github.com/unindented/markdown-it-loader): Compiles Markdown to HTML using the markdown-it parser
