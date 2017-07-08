@@ -28,7 +28,7 @@ When using multiple entry points you must override the default `output.filename`
 }
 ```
 
-## Examples
+## Examples1
 
 * [multiple-entry-points](https://github.com/webpack/webpack/tree/master/examples/multiple-entry-points)
 * [multi-part-library](https://github.com/webpack/webpack/tree/master/examples/multi-part-library)
