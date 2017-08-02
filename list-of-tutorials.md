@@ -242,6 +242,12 @@ Comprehensive introduction to webpack, held at the [MNUG (munich node.js user gr
 
 ## Screencasts
 
+### [Webpack Core Concepts Video](https://www.youtube.com/watch?v=OBxNw5S9LcU)
+
+The core concepts of webpack and demo of converting a traditional app to using webpack on YouTube by Tom Friedhof.
+
+2017-08-02 @tomfriedhof
+
 ### [Webpack screencast (russian language only)](https://www.youtube.com/playlist?list=PLDyvV36pndZHfBThhg4Z0822EEG9VGenn)
 
 Complete webpack introduction on YouTube by Ilya Kantor, russian language only.
