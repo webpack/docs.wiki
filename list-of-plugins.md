@@ -99,6 +99,17 @@ new DotenvWebpack([options]);
 ```
 Wraps [dotenv](https://www.npmjs.com/package/dotenv) to include environment variables in your bundle. Only includes **explicitly defined variables** in the final bundle.
 
+
+### [`RawBundlerPlugin`](https://www.npmjs.com/package/webpack-raw-bundler) [![npm](https://img.shields.io/npm/dm/webpack-raw-bundler.svg?style=flat-square)]()
+``` javascript
+new RawBundlerPlugin({
+    bundles: [ "vendor.js" ],
+    "vendor.js": [ 'js/*.js' ]
+})
+```
+A Webpack plugin to merge your files, unedited, into a single file. See repo for a full list of options.
+
+
 ## output
 
 ### `BannerPlugin`
