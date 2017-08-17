@@ -107,7 +107,7 @@ new RawBundlerPlugin({
     "vendor.js": [ 'js/*.js' ]
 })
 ```
-A Webpack plugin to merge your files, unedited, into a single file. See repo for a full list of options.
+Merges your files, unedited, into a single file. See repo for a full list of options.
 
 
 ## output
