@@ -27,7 +27,7 @@ module: {
 Note that webpack currently only searches in your node modules folder for loaders. If these loaders are defined outside your node modules folder you would need to use the `resolveLoader` property to get webpack to include your loaders. For example lets say you have your custom loaders included in a folder called `loaders`. You would have to add the following to your config file: 
 ``` javascript
 resolveLoader: {
-modules: ['node_modules', path_resolve[__dirname, 'loaders']
+modules: ['node_modules', path_resolve(__dirname, 'loaders')]
 }
 ```
 
