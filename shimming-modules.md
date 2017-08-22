@@ -19,15 +19,15 @@ Examples:
 
 ##### `file.js` expects a global variable `$` and you have a module `jquery` that should be used.
 
-`require("imports?$=jquery!./file.js")`
+`require("imports-loader?$=jquery!./file.js")`
 
 ##### `file.js` expects its configuration on a global variable `xConfig` and you want it to be `{value:123}`.
 
-`require("imports?xConfig=>{value:123}!./file.js")`
+`require("imports-loader?xConfig=>{value:123}!./file.js")`
 
 ##### `file.js` expect that `this` is the global context.
 
-`require("imports?this=>window!./file.js")` or `require("imports?this=>global!./file.js")`
+`require("imports-loader?this=>window!./file.js")` or `require("imports-loader?this=>global!./file.js")`
 
 ## [[plugin | list of plugins]] `ProvidePlugin`
 
@@ -57,19 +57,19 @@ Examples:
 
 ##### The file sets a variable in the global context with `var XModule = ...`.
 
-`var XModule = require("exports?XModule!./file.js")`
+`var XModule = require("exports-loader?XModule!./file.js")`
 
 ##### The file sets multiple variables in the global context with `var XParser, Minimizer`.
 
-`var XModule = require("exports?Parser=XParser&Minimizer!./file.js"); XModule.Parser; XModule.Minimizer`
+`var XModule = require("exports-loader?Parser=XParser&Minimizer!./file.js"); XModule.Parser; XModule.Minimizer`
 
 ##### The file sets a global variable with `XModule = ...`.
 
-`require("imports?XModule=>undefined!exports?XModule!./file.js")` (import to not leak to the global context)
+`require("imports-loader?XModule=>undefined!exports-loader?XModule!./file.js")` (import to not leak to the global context)
 
 ##### The file sets a property on `window` `window.XModule = ...`.
 
-`require("imports?window=>{}!exports?window.XModule!./file.js")`
+`require("imports-loader?window=>{}!exports-loader?window.XModule!./file.js")`
 
 
 
@@ -84,11 +84,11 @@ Examples:
 
 ##### Broken AMD
 
-`require("imports?define=>false!./file.js")`
+`require("imports-loader?define=>false!./file.js")`
 
 ##### Broken CommonJs
 
-`require("imports?require=>false!./file.js")`
+`require("imports-loader?require=>false!./file.js")`
 
 ## [[configuration]] option `module.noParse`
 
@@ -132,13 +132,13 @@ Example:
 
 ##### Expose `file.js` as `XModule` to the global context
 
-`require("expose?XModule!./file.js")`
+`require("expose-loader?XModule!./file.js")`
 
 
 Another Example: 
 
 ``` 
-   require('expose?$!expose?jQuery!jquery');
+   require('expose-loader?$!expose?jQuery!jquery');
    
    ...
 
@@ -161,4 +161,4 @@ By making jQuery available as a global namespace in our file containing jQuery c
 
 In rare cases when you have to apply more than one technique, you need to use the correct order of loaders:
 
-inlined: `expose!imports!exports`, configuration: expose before imports before exports.
+inlined: `expose-loader!imports-loader!export-loaders`, configuration: expose before imports before exports.
