@@ -167,10 +167,12 @@ In this example, we're going to tell webpack to run our source files through [Ba
 4. Modify `webpack.config.js` to process all `.js` files using `babel-loader`.
 
     ```js
+    const path = require('path');
+
     module.exports = {
         entry: './src/app.js',
         output: {
-            path: './bin',
+            path: path.resolve(__dirname, 'bin'),
             filename: 'app.bundle.js',
         },
         module: {
