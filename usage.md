@@ -95,10 +95,12 @@ As your project grows and your configuration becomes more complex, it becomes un
 1. Create `webpack.config.js`:
 
     ```js
+    const path = require('path');
+
     module.exports = {
         entry: './src/app.js',
         output: {
-            path: './bin',
+            path: path.resolve(__dirname, 'bin'),
             filename: 'app.bundle.js'
         }
     };
