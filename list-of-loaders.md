@@ -85,7 +85,7 @@
 * [`w3c-manifest`](https://github.com/mariusGundersen/w3c-manifest-loader): Loads a WebApp manifest.json file.
 * [`web-app-manifest`](https://www.npmjs.com/package/web-app-manifest-loader): Load images referenced in the icons and splash_screens fields in a Web App Manifest.
 * [`manifest-scope`](https://www.npmjs.com/package/manifest-scope-loader): Sets the scope of a web app manifest to the public path.
-* [`manifest`](https://github.com/bronson/manifest-webpack-loader) package.json: Copies relevant fields from `package.json` into `manifest.json` (especially version).
+* [`manifest-package`](https://github.com/bronson/manifest-package-loader): Copies relevant fields from `package.json` into `manifest.json` (especially version).
 * [`less-vars`](https://www.npmjs.com/package/less-vars-loader): Extracts variables from a given less file and returns it as JSON.
 * [`await`](https://www.npmjs.com/package/await-loader): Like `promise-loader`, but simpler. Wraps request in a `require.ensure` block (promise).
 * [`web-components`](https://www.npmjs.com/package/web-components-loader): Makes it incredibly easy to import a multi-file Web Component into your project.
