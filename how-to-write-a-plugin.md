@@ -144,7 +144,7 @@ MyPlugin.prototype.apply = function(compiler) {
     // Explore each chunk (build output):
     compilation.chunks.forEach(function(chunk) {
       // Explore each module within the chunk (built inputs):
-      chunk.modules.forEach(function(module) {
+      chunk.forEachModule(function(module) {
         // Explore each source file path that was included into the module:
         module.fileDependencies.forEach(function(filepath) {
           // we've learned a lot about the source structure now...
