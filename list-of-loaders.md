@@ -44,7 +44,7 @@
 * [`icon-maker`](https://github.com/unimonkiez/icon-maker-loader): Load SVG and bundle it to font and css, returns the class string to use that icon.
 * [`skeleton`](https://github.com/anseki/skeleton-loader): Execute your custom procedure. It works as your custom loader.
 * [`pre-proc`](https://github.com/anseki/pre-proc-loader): Super simple preprocessor.
-
+* [`echo`](https://github.com/nippur72/echo-loader): Debugs to console the file or filename processed by another loader.
 
 ## packaging
 
