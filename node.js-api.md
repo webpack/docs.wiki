@@ -98,6 +98,8 @@ For more granular control, pass an object that can have these booleans set:
 
 `options.assets` add assets information
 
+`options.env` add `--env` information
+
 `options.chunks` add chunk information (setting this to `false` allows for a less verbose output)
 
 `options.chunkModules` add built modules information to chunk information
