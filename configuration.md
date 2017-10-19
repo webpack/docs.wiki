@@ -375,7 +375,7 @@ Example:
 
 ``` javascript
 module: {
-  loaders: [
+  rules: [
     {
       // "test" is commonly used to match the file extension
       test: /\.jsx$/,
