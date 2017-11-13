@@ -867,3 +867,18 @@ var plugins = [];
 }
 ```
 This plugin tracks changes in your GraphQL Schema and generates its introspection in `json` and `txt` formats.
+
+### [`filewatcherWebpackPlugin `](https://github.com/sap9433/filewatcher-webpack-plugin) [![npm](https://img.shields.io/npm/dm/filewatcher-webpack-plugin.svg?style=flat-square)]()
+
+``` javascript
+const filewatcherPlugin = require('filewatcher-webpack-plugin');
+
+var plugins = [];
+{
+  plugins: [
+    new filewatcherPlugin({watchFileRegex: ['../scriptFolder/**/*.js', '../stylesheets/**/*.css']})
+  ]
+}
+```
+
+This plugin watches files / folders not under Webpack watch. Accepts glob pattern. Turbo powered by [chokidar](https://github.com/paulmillr/chokidar). Here we are watching "all files contained in folder named `scriptFolder` and `stylesheets` (or any nested folder inside it) having extension .js or .css respectively"..
