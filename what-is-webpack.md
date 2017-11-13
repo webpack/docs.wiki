@@ -6,7 +6,7 @@ For documentation to webpack 2.x, please visit our [new documentation page!!](ht
 webpack takes modules with dependencies and generates static assets representing those modules.
 
 ![modules with dependencies ---webpack---> static assets](https://webpack.github.io/assets/what-is-webpack.png)
-ssss
+
 ## Why another module bundler?
 
 Existing module bundlers are not well suited for big projects (big single page applications). The most pressing reason for developing another module bundler was [[Code Splitting]] and that static assets should fit seamlessly together through modularization.
