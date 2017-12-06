@@ -6,7 +6,7 @@
 new webpack.NormalModuleReplacementPlugin(resourceRegExp, newResource)
 ```
 
-Replace resources that matches `resourceRegExp` with `newResource`. If `newResource` is relative, it is resolved relative to the previous resource.
+Replace resources that match `resourceRegExp` with `newResource`. If `newResource` is relative, it is resolved relative to the previous resource.
 If `newResource` is a function, it is expected to overwrite the 'request' attribute of the supplied object.
 
 ### `ContextReplacementPlugin`
@@ -41,7 +41,7 @@ new webpack.PrefetchPlugin([context], request)
 
 A request for a normal module, which is resolved and built even before a require to it occurs. This can boost performance. Try to profile the build first to determine clever prefetching points.
 
-`context` a absolute path to a directory
+`context` an absolute path to a directory
 
 `request` a request string for a normal module
 
@@ -137,9 +137,9 @@ Adds a banner to the top of each generated chunk.
 new webpack.optimize.DedupePlugin()
 ```
 
-Search for equal or similar files and deduplicate them in the output. This comes with some overhead for the entry chunk, but can reduce file size effectively.
+Search for equal or similar files and deduplicate them in the output. This comes with some overhead for the entry chunk but can reduce file size effectively.
 
-This doesn't change the module semantics at all. Don't expect to solve problems with multiple module instance. They won't be one instance after deduplication.
+This doesn't change the module semantics at all. Don't expect to solve problems with multiple module instances. They won't be one instance after deduplication.
 
 **Note: Don't use it in watch mode. Only for production builds.**
 
@@ -175,9 +175,9 @@ Merge small chunks that are lower than this min size (in chars). Size is approxi
 new webpack.optimize.OccurrenceOrderPlugin(preferEntry)
 ```
 
-Assign the module and chunk ids by occurrence count. Ids that are used often get lower (shorter) ids. This make ids predictable, reduces total file size and is recommended.
+Assign the module and chunk ids by occurrence count. Ids that are used often get lower (shorter) ids. This make ids predictable reduces total file size and is recommended.
 
-`preferEntry` (boolean) give entry chunks higher priority. This make entry chunks smaller but increases the overall size. (recommended)
+`preferEntry` (boolean) give entry chunks higher priority. This makes entry chunks smaller but increases the overall size. (recommended)
 
 ### `UglifyJsPlugin`
 
@@ -229,7 +229,7 @@ Additional options:
 
 **Mangling names configuration**
 
-A specific configuration is about mangling variable names. By default the mangle option is on. But you can configure the plugin to avoid mangling specific variable names by passing an except list:
+A specific configuration is about mangling variable names. By default, the mangle option is on. But you can configure the plugin to avoid mangling specific variable names by passing an except list:
 
 ```
 new webpack.optimize.UglifyJsPlugin({
@@ -239,7 +239,7 @@ new webpack.optimize.UglifyJsPlugin({
 })
 ```
 
-With this the plugin will not mangle any occurrence of `$super`, `$`, `exports` or `require`.
+With this, the plugin will not mangle any occurrence of `$super`, `$`, `exports` or `require`.
  
 ### [`ngAnnotatePlugin`](https://github.com/jeffling/ng-annotate-webpack-plugin) [![npm](https://img.shields.io/npm/dm/ng-annotate-webpack-plugin.svg?style=flat-square)]()
 ``` javascript
@@ -256,10 +256,10 @@ new webpack.optimize.CommonsChunkPlugin(options)
 
 * `options.name` or `options.names` (`string|string[]`): The chunk name of the commons chunk. An existing chunk can be selected by passing a name of an existing chunk. If an array of strings is passed this is equal to invoking the plugin multiple times for each chunk name. If omitted and `options.async` or `options.children` is set all chunks are used, otherwise `options.filename` is used as chunk name.
 * `options.filename` (`string`): The filename template for the commons chunk. Can contain the same placeholder as `output.filename`. If omitted the original filename is not modified (usually `output.filename` or `output.chunkFilename`).
-* `options.minChunks` (`number|Infinity|function(module, count) -> boolean`): The minimum number of chunks which need to contain a module before it's moved into the commons chunk. The number must be greater than or equal 2 and lower than or equal to the number of chunks. Passing `Infinity` just creates the commons chunk, but moves no modules into it. By providing a `function` you can add custom logic. (Defaults to the number of chunks)
+* `options.minChunks` (`number|Infinity|function(module, count) -> boolean`): The minimum number of chunks which need to contain a module before it's moved into the commons chunk. The number must be greater than or equal 2 and lower than or equal to the number of chunks. Passing `Infinity` just creates the commons chunk but moves no modules into it. By providing a `function` you can add custom logic. (Defaults to the number of chunks)
 * `options.chunks` (`string[]`): Select the source chunks by chunk names. The chunk must be a child of the commons chunk. If omitted all entry chunks are selected.
 * `options.children` (`boolean`): If `true` all children of the commons chunk are selected
-* `options.async` (`boolean|string`): If `true` a new async commons chunk is created as child of `options.name` and sibling of `options.chunks`. It is loaded in parallel with `options.chunks`. It is possible to change the name of the output file by providing the desired string instead of `true`.
+* `options.async` (`boolean|string`): If `true` a new async commons chunk is created as a child of `options.name` and sibling of `options.chunks`. It is loaded in parallel with `options.chunks`. It is possible to change the name of the output file by providing the desired string instead of `true`.
 * `options.minSize` (`number`): Minimum size of all common module before a commons chunk is created.
 
 Examples:
@@ -317,11 +317,11 @@ new CommonsChunkPlugin({
 <script src="app.js" charset="utf-8"></script>
 ```
 
-Hint: In combination with long term caching you may need to use [this plugin](https://github.com/diurnalist/chunk-manifest-webpack-plugin) to avoid that the vendor chunk changes. You should also use records to ensure stable module ids.
+Hint: In combination with long-term caching you may need to use [this plugin](https://github.com/diurnalist/chunk-manifest-webpack-plugin) to avoid that the vendor chunk changes. You should also use records to ensure stable module ids.
 
 #### 3. Move common modules into the parent chunk
 
-With Code Splitting multiple child chunks of a chunk can have common modules. You can move these common modules into the parent (This reduces overall size, but has a negative effect on the initial load time. It can be useful if it is expected that a user need to download many sibling chunks).
+With Code Splitting, multiple child chunks of a chunk can have common modules. You can move these common modules into the parent (This reduces overall size, but has a negative effect on the initial load time. It can be useful if it is expected that a user needs to download many sibling chunks).
 
 ``` js
 new CommonsChunkPlugin({
@@ -362,19 +362,19 @@ new CommonsChunkPlugin({
 new webpack.optimize.AggressiveMergingPlugin(options)
 ```
 
-A plugin for a more aggressive chunk merging strategy. Even similar chunks are merged if the total size is reduced enough. As an option modules that are not common in these chunks can be moved up the chunk tree to the parents.
+A plugin for a more aggressive chunk merging strategy. Even similar chunks are merged if the total size is reduced enough. As option modules that are not common in these chunks can be moved up the chunk tree to the parents.
 
-`options.minSizeReduce` A factor which defines the minimal required size reduction for chunk merging. Defaults to `1.5` which means that the total size need to be reduce by 50% for chunk merging.
+`options.minSizeReduce` A factor which defines the minimally required size reduction for chunk merging. Defaults to `1.5` which means that the total size needs to be reduced by 50% for chunk merging.
 
 `options.moveToParents` When set, modules that are not in both merged chunks are moved to all parents of the chunk. Defaults to `false`.
 
-`options.entryChunkMultiplicator` When `options.moveToParents` is set, moving to an entry chunk is more expensive. Defaults to `10`, which means moving to an entry chunk is ten times more expensive than moving to an normal chunk.
+`options.entryChunkMultiplicator` When `options.moveToParents` is set, moving to an entry chunk is more expensive. Defaults to `10`, which means moving to an entry chunk is ten times more expensive than moving to a normal chunk.
 
 ### `DllPlugin`
 
-Output "dll" bundles. Dll bundles doesn't execute any of your module's code. They only include modules. A dll bundle exports a function which can be used to "require" modules by id (the internal require function). In addition to that a manifest json file is written to a specified location which contains mappings from real request to module id.
+Output "dll" bundles. Dll bundles don't execute any of your module's code. They only include modules. A dll bundle exports a function which can be used to "require" modules by id (the internal require function). In addition to that, a manifest json file is written to a specified location which contains mappings from real request to module id.
 
-Combine this plugins with `output.library` option to expose the dll function i. e. into the global scope.
+Combine this plugin with `output.library` option to expose the dll function i. e. into the global scope.
 
 ``` js
 new DllPlugin({
@@ -445,7 +445,7 @@ Generates a HTML5 Application Cache manifest
 
 ### [`OfflinePlugin`](https://github.com/NekR/offline-plugin) [![npm](https://img.shields.io/npm/dm/offline-plugin.svg?style=flat-square)]()
 
-Plugin which brings offline support into your project. It generates `ServiceWorker` based on output files and chosen update strategy. `AppCache` is used as a fallback when `ServiceWorker` is not available.
+Plugin which brings offline support to your project. It generates `ServiceWorker` based on output files and chosen update strategy. `AppCache` is used as a fallback when `ServiceWorker` is not available.
 
 ### [`SWPrecacheWebpackPlugin`](https://github.com/goldhand/sw-precache-webpack-plugin) [![npm](https://img.shields.io/npm/dm/sw-precache-webpack-plugin.svg?style=flat-square)](https://www.npmjs.com/package/sw-precache-webpack-plugin)
 
@@ -478,7 +478,7 @@ Use angular.js modules with webpack.
 new webpack.DefinePlugin(definitions)
 ```
 
-The DefinePlugin allows you to create global constants which can be configured at **compile** time. This can be very useful for allowing different behaviour between development builds and release builds.  For example, you might use a global constant to determine whether logging takes place; perhaps you perform logging in your development build but not in the release build.  That's the sort of scenario the DefinePlugin facilitates.
+The DefinePlugin allows you to create global constants which can be configured at **compile** time. This can be very useful for allowing different behavior between development builds and release builds.  For example, you might use a global constant to determine whether logging takes place; perhaps you perform logging in your development build but not in the release build.  That's the sort of scenario the DefinePlugin facilitates.
 
 Example:
 
@@ -537,7 +537,7 @@ console.log('Production log')
 new webpack.ProvidePlugin(definitions)
 ```
 
-Automatically loaded modules. Module (value) is loaded when the identifier (key) is used as free variable in a module. The identifier is filled with the exports of the loaded module.
+Automatically loaded modules. Module (value) is loaded when the identifier (key) is used as a free variable in a module. The identifier is filled with the exports of the loaded module.
 
 Example: 
 
@@ -609,7 +609,7 @@ new webpack.SourceMapDevToolPlugin({
 
 Adds SourceMaps for assets.
 
-`test`, `include` and `exclude` are used to determine which assets should be processed. Each one can be a RegExp (asset filename is matched), a string (asset filename need to start with this string) or a Array of those (any of them need to be matched). `test` defaults to `.js` files if omitted.
+`test`, `include` and `exclude` are used to determine which assets should be processed. Each one can be a RegExp (asset filename is matched), a string (asset filename need to start with this string) or an Array of those (any of them need to be matched). `test` defaults to `.js` files if omitted.
 
 `filename` defines the output filename of the SourceMap. If no value is provided the SourceMap is inlined.
 
@@ -691,7 +691,7 @@ HtmlWebpackPlugin = require('html-webpack-plugin');
 new HtmlWebpackPlugin({ title: 'Webpack App' })
 ```
 
-Generates a solid base html page for your web application with all your webpack generated css and js files built in.
+Generates a solid base html page for your web application with all your webpack generated CSS and js files built in.
 Supports custom templates, favicon, html-minifications and more: 
 
 ### [`StaticSiteGeneratorWebpackPlugin`](https://github.com/markdalgleish/static-site-generator-webpack-plugin) [![npm](https://img.shields.io/npm/dm/static-site-generator-webpack-plugin.svg?style=flat-square)]()
@@ -738,7 +738,7 @@ new S3Plugin({
 })
 ```
 
-Uploads your content to s3. Can also run your html files through [cdnizer](https://www.npmjs.com/package/cdnizer) to change the url to match
+Uploads your content to s3. Can also run your html files through [cdnizer](https://www.npmjs.com/package/cdnizer) to change the URL to match
 
 ### [`BellOnBundlerErrorPlugin `](https://github.com/senotrusov/bell-on-bundler-error-plugin) [![npm](https://img.shields.io/npm/dm/bell-on-bundler-error-plugin.svg?style=flat-square)]()
 
@@ -752,7 +752,7 @@ var BellOnBundlerErrorPlugin = require('bell-on-bundler-error-plugin')
 }
 ```
 
-Get notification on bundler build errors. On that occasion, a bell character will be written to STDERR output.
+Get a notification of bundler build errors. On that occasion, a bell character will be written to STDERR output.
 
 ### [`WebpackBuildNotifierPlugin`](https://github.com/RoccoC/webpack-build-notifier) [![npm](https://img.shields.io/npm/dm/webpack-build-notifier.svg?style=flat-square)]()
 
@@ -803,7 +803,7 @@ var styleContext = require.context(".", true, /.css$/);
 
 angularResourceUtil.requireAll(styleContext);
 
-Define the main Angular module. Also require all files whose name end with .controller.js which contain submodules. Notice that the module names are returned as an array and passed to the factory method as dependencies of the main module:
+Define the main Angular module. Also, require all files whose name end with .controller.js which contain submodules. Notice that the module names are returned as an array and passed to the factory method as dependencies of the main module:
 
 var controllerContext = require.context('.', true, /\.controller\.js$/)
 
@@ -881,4 +881,4 @@ var plugins = [];
 }
 ```
 
-This plugin watches files / folders not under Webpack watch. Accepts glob pattern. Turbo powered by [chokidar](https://github.com/paulmillr/chokidar). Here we are watching "all files contained in folder named `scriptFolder` and `stylesheets` (or any nested folder inside it) having extension .js or .css respectively"..
+This plugin watches files/folders not under Webpack watch. Accepts glob pattern. Turbo powered by [chokidar](https://github.com/paulmillr/chokidar). Here we are watching "all files contained in folder named `scriptFolder` and `stylesheets` (or any nested folder inside it) having extension .js or .css respectively"..
