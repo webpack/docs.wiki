@@ -1,6 +1,6 @@
 If you are looking to speed up webpack, you might be able to further improve the performance of your webpack build performance by following any number of the following tips and methods:
 
-# Incremental buil
+# Incremental build
 
 Make sure you don't do a full rebuild. Webpack has a great caching layer that allows you to keep already compiled modules in memory. There are some tools that help to use it:
 
