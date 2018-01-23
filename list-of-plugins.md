@@ -882,3 +882,20 @@ var plugins = [];
 ```
 
 This plugin watches files/folders not under Webpack watch. Accepts glob pattern. Turbo powered by [chokidar](https://github.com/paulmillr/chokidar). Here we are watching "all files contained in folder named `scriptFolder` and `stylesheets` (or any nested folder inside it) having extension .js or .css respectively"..
+
+### [`NodeSecurityPlugin`](https://github.com/hsz/webpack-nodesecurity-plugin) [![npm](https://img.shields.io/npm/dm/webpack-nodesecurity-plugin.svg?style=flat-square)]()
+
+``` javascript
+const NodeSecurityPlugin = require('webpack-nodesecurity-plugin');
+
+var plugins = [];
+{
+  plugins: [
+    new NodeSecurityPlugin()
+  ]
+}
+```
+
+Webpack plugin that runs the Node Security Platform audit on your package.json, package-lock.json or npm-shrinkwrap.json.
+
+It is a wrapper for the [nodesecurity/nsp](https://github.com/nodesecurity/nsp) package.
