@@ -1,5 +1,3 @@
-Welcome to the documentation of webpack.
+Welcome to the documentation of webpack 1.
 
-# Browse the [documentation website](http://webpack.github.io/docs/)
-
-or read it in the github wiki: [[contents]]
+[[contents]]
