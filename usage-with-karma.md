@@ -51,11 +51,6 @@ module.exports = function(config) {
 				chunks: false
 			}
 		},
-
-		plugins: [
-			require("karma-webpack")
-		]
-
 	});
 };
 ```
