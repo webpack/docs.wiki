@@ -40,6 +40,12 @@ Perfect SourceMaps are slow.
 
 The UglifyJsPlugin uses SourceMaps to map errors to source code. And SourceMaps are slow. As you should only use this in production, this is fine. If your production build is *really* slow (or doesn't finish at all) you can disable it with `new UglifyJsPlugin({ sourceMap: false })`.
 
+# Uglifying
+
+The UglifyJsPlugin introduced the `parallel` flag in its version 1. Using this flag can _massively_ speed up your bundle!
+
+If you are using webpack 1, 2, or 3's built-in UglifyJsPlugin, then consider not using the built-in plugin, and `npm install UglifyJsPlugin` manually, in order to upgrade to version 1 and get these additional speed benefits.
+
 # `resolve.root` vs `resolve.modulesDirectories`
 
 Only use [`resolve.modulesDirectories`](http://webpack.github.io/docs/configuration.html#resolve-modulesdirectories) for nested paths. Most paths should use [`resolve.root`](http://webpack.github.io/docs/configuration.html#resolve-root). This can give [significant performance gains](https://github.com/webpack/webpack/issues/1574#issuecomment-157520561). See also [this discussion](https://github.com/webpack/webpack/issues/472#issuecomment-55706013).
@@ -59,3 +65,13 @@ If you have a bunch of rarely changing modules (i.e. vendor libs) and chunking d
 To create the DLL bundle beforehand you need to use the `DllPlugin`. Here is an [example](https://github.com/webpack/webpack/tree/master/examples/dll). This emits a public bundle and a private manifest file.
 
 To use the DLL bundle from the app bundle you need to use the `DllReferencePlugin`. Here is an [example](https://github.com/webpack/webpack/tree/master/examples/dll-user). This stops following the dependency graph of your app when a module from the DLL bundle is found.
+
+# Optional loaders
+
+Some loaders are not always necessary. For example, image-webpack-loader optimises images, and isn't actually needed in development - instead just file-loader can be used.
+
+# Caching
+
+Caching methods like HardSourceWebpackPlugin and cache-loader are great for local development, and can cut off large amounts of time.
+
+They also have an initial overhead, however. Dropping caching in your production config can save you this overhead.
