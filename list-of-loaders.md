@@ -120,6 +120,7 @@
 * [`ion`](https://github.com/ion-lang/loader): Loads [ion](https://github.com/ion-lang/ion) files and compiles them to JavaScript.
 * [`json-files-merge`](https://github.com/dsebastien/json-files-merge-loader): Loads and merges JSON files for inclusion in bundles (useful JSON-based i18n/config merging)
 * [`assemblyscript-live-loader`](https://github.com/dongsik-yoo/assemblyscript-live-loader): Compiles assemblyscript files and loads .wasm(WebAssembly) files.
+* [`fengari-loader`](https://github.com/fengari-lua/fengari-loader/): Runs Lua code using [fengari](https://fengari.io)
 
 ## templating
 
