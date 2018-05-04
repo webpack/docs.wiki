@@ -45,6 +45,7 @@
 * [`skeleton`](https://github.com/anseki/skeleton-loader): Execute your custom procedure. It works as your custom loader.
 * [`pre-proc`](https://github.com/anseki/pre-proc-loader): Super simple preprocessor.
 * [`echo`](https://github.com/nippur72/echo-loader): Debugs to console the file or filename processed by another loader.
+* [`shell`](https://github.com/localjo/shell-loader): Run arbitrary shell scripts on files. Useful as a shim for preprocessors that don't have dedicated loaders.
 
 ## packaging
 
