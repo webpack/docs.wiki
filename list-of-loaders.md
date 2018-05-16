@@ -127,6 +127,7 @@
 
 * [`html`](https://github.com/webpack/html-loader): Exports HTML as string, require references to static resources.
 * [`dom`](https://github.com/Wizcorp/dom-loader): Exports HTML in a DOM element container.
+* [`dom-element`](https://github.com/Makio64/dom-element-loader): Exports HTML as a DOM element.
 * [`riot`](https://github.com/esnunes/riotjs-loader): Load RiotJS tags and convert them to javascript.
 * [`pug`](https://github.com/pugjs/pug-loader): Loads Pug/Jade template and returns a function
 * [`jade-html`](https://github.com/bline/jade-html-loader): Loads Jade template and returns generated HTML
