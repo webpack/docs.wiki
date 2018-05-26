@@ -197,7 +197,7 @@
 * [`bulma`](https://github.com/stipsan/bulma-loader) Customize [Bulma](http://bulma.io/) in your [css-modules](https://github.com/css-modules/css-modules).
 * [`css-to-string`](https://github.com/smithad15/css-to-string-loader) Convert the output of the [`css-loader`](https://github.com/webpack/css-loader) back to a string.
 * [`animation`](https://github.com/maxpleaner/animation-loader): Manipulate gifs and convert them to webm.
-
+* [`css-file-loader`](https://github.com/arshtepe/css-file-loader): Load css resources like image, fonts...
 ## translation
 
 * [`po`](https://github.com/perchlayer/po-loader): Loads a PO gettext file and returns JSON
