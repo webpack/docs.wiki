@@ -93,6 +93,7 @@
 * [`htmlclean`](https://github.com/anseki/htmlclean-loader): Simple and safety HTML/SVG cleaner to minify without changing its structure.
 * [`sprite`](https://github.com/youzan/sprite-loader): Collects images from style sheet and creates image sprite.
 * [`react-declaration`](https://github.com/kudla/react-declaration-loader): Populates JSX sources with React declaration.
+* [`dom-script-loader`](https://www.npmjs.com/package/dom-script-loader): Load any javascript if error with other loader
 
 ## dialects
 
@@ -247,4 +248,3 @@
 * [`performance-loader`](https://github.com/maxkostow/performance-loader): profile module performance
 * [`license-loader`](https://github.com/cchamberlain/license-loader): Injects licenses and metadata as inline banners in output bundle.
 * [`strict-loader`](https://github.com/mistadikay/strict-loader): Adds `'use strict';` in the beginning of each source
-* [`dom-script-loader`](https://www.npmjs.com/package/dom-script-loader): Load any javascript if error with other loader
