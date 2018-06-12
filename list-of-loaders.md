@@ -46,6 +46,7 @@
 * [`pre-proc`](https://github.com/anseki/pre-proc-loader): Super simple preprocessor.
 * [`echo`](https://github.com/nippur72/echo-loader): Debugs to console the file or filename processed by another loader.
 * [`shell`](https://github.com/localjo/shell-loader): Run arbitrary shell scripts on files. Useful as a shim for preprocessors that don't have dedicated loaders.
+* [`dom-script-loader`](https://www.npmjs.com/package/dom-script-loader): Load any javascript if error with other loader.
 
 ## packaging
 
@@ -93,7 +94,6 @@
 * [`htmlclean`](https://github.com/anseki/htmlclean-loader): Simple and safety HTML/SVG cleaner to minify without changing its structure.
 * [`sprite`](https://github.com/youzan/sprite-loader): Collects images from style sheet and creates image sprite.
 * [`react-declaration`](https://github.com/kudla/react-declaration-loader): Populates JSX sources with React declaration.
-* [`dom-script-loader`](https://www.npmjs.com/package/dom-script-loader): Load any javascript if error with other loader
 
 ## dialects
 
