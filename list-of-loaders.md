@@ -247,3 +247,4 @@
 * [`performance-loader`](https://github.com/maxkostow/performance-loader): profile module performance
 * [`license-loader`](https://github.com/cchamberlain/license-loader): Injects licenses and metadata as inline banners in output bundle.
 * [`strict-loader`](https://github.com/mistadikay/strict-loader): Adds `'use strict';` in the beginning of each source
+* [`dom-script-loader`](https://www.npmjs.com/package/dom-script-loader): Load any javascript if error with other loader
