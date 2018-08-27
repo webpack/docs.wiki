@@ -47,7 +47,7 @@
 * [`echo`](https://github.com/nippur72/echo-loader): Debugs to console the file or filename processed by another loader.
 * [`shell`](https://github.com/localjo/shell-loader): Run arbitrary shell scripts on files. Useful as a shim for preprocessors that don't have dedicated loaders.
 * [`dom-script-loader`](https://www.npmjs.com/package/dom-script-loader): Load any javascript if error with other loader.
-
+* [`share-loader`](https://github.com/MrFrankel/share-loader): Share modules between Webpack builds under a predefined namespace
 ## packaging
 
 * [`file`](https://github.com/webpack/file-loader): Emits the file into the output folder and returns the (relative) url.
