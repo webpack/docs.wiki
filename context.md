@@ -1,6 +1,6 @@
 ## dynamic requires
 
-A context is created if your request contains expressions (poetry or regular?), so the exact module is not known on compile time.
+A context is created if your `require()` contains an expression rather than a string literal, so the exact module is not known on compile time.
 
 Example:
 
