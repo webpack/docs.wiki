@@ -1,4 +1,4 @@
-> webpack is fed a configuration object. Depending on your usage of webpack there are two ways to pass this configuration object:
+f> webpack is fed a configuration object. Depending on your usage of webpack there are two ways to pass this configuration object:
 
 ### CLI
 
